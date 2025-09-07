@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高知県親子イベント情報</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-heart"></i> 高知県親子イベント情報</h1>
+            <p>高知県内の親子で楽しめるイベントを自動収集してお届けします</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#today-tomorrow" class="active"><i class="fas fa-calendar-day"></i> 今日・明日</a></li>
+                <li><a href="#calendar"><i class="fas fa-calendar-alt"></i> カレンダー</a></li>
+                <li><a href="#search"><i class="fas fa-search"></i> 検索</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- 今日・明日のイベントセクション -->
+        <section id="today-tomorrow" class="section active">
+            <h2><i class="fas fa-star"></i> 今日・明日開催のイベント</h2>
+            <div class="loading" id="loading-today">
+                <i class="fas fa-spinner fa-spin"></i> イベント情報を取得中...
+            </div>
+            <div class="events-grid" id="today-events">
+                <!-- 今日・明日のイベントがここに表示されます -->
+            </div>
+        </section>
+
+        <!-- カレンダーセクション -->
+        <section id="calendar" class="section">
+            <h2><i class="fas fa-calendar-alt"></i> イベントカレンダー</h2>
+            <div class="calendar-controls">
+                <button id="prev-month" class="btn-control"><i class="fas fa-chevron-left"></i></button>
+                <h3 id="current-month"></h3>
+                <button id="next-month" class="btn-control"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="calendar-container">
+                <div class="calendar" id="calendar-grid">
+                    <!-- カレンダーがここに生成されます -->
+                </div>
+            </div>
+            <div class="selected-date-events" id="selected-date-events">
+                <!-- 選択された日のイベントがここに表示されます -->
+            </div>
+        </section>
+
+        <!-- 検索セクション -->
+        <section id="search" class="section">
+            <h2><i class="fas fa-search"></i> イベント検索</h2>
+            <div class="search-form">
+                <input type="text" id="search-input" placeholder="キーワードで検索...">
+                <button id="search-btn" class="btn-primary"><i class="fas fa-search"></i> 検索</button>
+            </div>
+            <div class="search-results" id="search-results">
+                <!-- 検索結果がここに表示されます -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 高知県親子イベント情報 - 最新情報を自動収集</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
